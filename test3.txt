@@ -1,4 +1,2 @@
 hi 
 I am afraid of git
-hello makkale
-how are u all
