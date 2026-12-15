@@ -1,2 +1,6 @@
 hi 
 I am afraid of git
+hello makkale
+what are you doing here
+Github is web based git repo hosting service
+Git is a version control
